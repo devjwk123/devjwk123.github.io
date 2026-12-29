@@ -38,13 +38,25 @@ for d in sorted((R/'posts').iterdir()):
         request_url=u+'request.md',caption_url=u+'caption.txt',bundle_url=u+'bundle.zip',caption=cap,
         media=[dict(order=n,url=u+x['file'],alt=x['alt'],bytes=(d/x['file']).stat().st_size,sha256=hashlib.sha256((d/x['file']).read_bytes()).hexdigest()) for n,x in enumerate(m['media'],1)],
         extra=[dict(url=u+x['file'],about=x['about']) for x in m.get('extra',[])]))
-RULES=['상태가 ready인 게시물만 올립니다. hold와 done은 올리지 않습니다.',
+TS={'ready':'해도 됨','hold':'아직 하지 말 것','done':'이미 끝남 (다시 하지 말 것)'}
+tasks=[]
+for d in sorted((R/'tasks').iterdir()):
+    if not (d/'meta.json').exists(): continue
+    m=json.loads((d/'meta.json').read_text()); assert m['status'] in TS
+    body=(d/'body.md').read_text().strip()
+    head=f"# 작업 요청: {m['title']}\n\n- 작업 id: {d.name}\n- 상태: {m['status']} ({TS[m['status']]})\n- 내용: {m['summary']}\n"
+    (d/'request.md').write_text(head+'\n'+body+'\n')
+    tasks.append(dict(id=d.name,**{k:m[k] for k in ('title','status','summary')},request_url=f'{BASE}tasks/{d.name}/request.md',body=body))
+RULES=['작업 요청과 게시물 두 가지가 있습니다. 작업 요청을 먼저 확인하고, 그다음 게시물을 봅니다.',
+ '작업 요청은 상태가 ready인 것만, 그 요청의 request.md에 적힌 범위 안에서만 합니다.',
+ '로그인, 비밀번호, 인증번호가 필요하면 멈추고 사용자가 직접 하게 합니다.',
+ '게시물은 상태가 ready인 것만 올립니다. hold와 done은 올리지 않습니다.',
  '게시물 하나가 폴더 하나입니다. 먼저 그 게시물의 request.md를 읽습니다.',
  '이미지, 영상, 캡션은 고치지 않고 그대로 옮깁니다.',
- '올릴 계정은 이 사이트에 적혀 있지 않습니다. 사용자가 알려 준 계정만 씁니다.',
+ '계정 이름은 이 사이트에 적혀 있지 않습니다. 사용자가 알려 준 계정만 씁니다.',
  '받은 파일이 열리지 않거나 개수가 다르면 올리지 말고 사용자에게 알립니다.']
-(R/'posts.json').write_text(json.dumps(dict(rules=RULES,status_values=ST,posts=posts),ensure_ascii=False,indent=1))
-md=['# 게시물 전달함','','사용자의 게시물 자료를 받아 인스타그램에 옮겨 올리기 위한 사이트입니다.','','## 규칙']+[f'{n}. {r}' for n,r in enumerate(RULES,1)]+['',f'전체 목록(JSON): {BASE}posts.json','','## 게시물']
+(R/'posts.json').write_text(json.dumps(dict(rules=RULES,tasks=[{k:v for k,v in t.items() if k!='body'} for t in tasks],posts=posts),ensure_ascii=False,indent=1))
+md=['# 게시물 전달함','','사용자가 맡긴 작업 요청과 게시물 자료를 모아 둔 사이트입니다.','','## 규칙']+[f'{n}. {r}' for n,r in enumerate(RULES,1)]+['',f'전체 목록(JSON): {BASE}posts.json','','## 작업 요청']+[x for t in tasks for x in (f"- [{t['status']}] {t['title']}: {t['summary']}",f"  - 요청: {t['request_url']}")]+['','## 게시물']
 for p in posts: md+=[f"- [{p['status']}] {p['title']} ({KIND[p['type']]}, 파일 {len(p['media'])}개)",f"  - 요청: {p['request_url']}",f"  - 묶음: {p['bundle_url']}"]
 t='\n'.join(md)+'\n'; (R/'llms.txt').write_text(t); (R/'README.md').write_text(t)
 (R/'robots.txt').write_text('User-agent: *\nAllow: /\n'); (R/'.nojekyll').write_text('')
@@ -59,10 +71,11 @@ def card(p):
 <p class="go"><a href="{b}request.md">요청 읽기 (request.md)</a> <a href="{b}bundle.zip" download>묶음 전체 받기 (bundle.zip)</a> <a href="{b}caption.txt">캡션 (caption.txt)</a></p>
 <h3>파일, 올리는 순서대로</h3><ol>{li}</ol>{'<h3>추가 문서</h3><ul>'+ex+'</ul>' if ex else ''}
 <h3>캡션</h3><pre>{e(p['caption'])}</pre></article>'''
+def tcard(t): return f'''<article id="task-{t['id']}" data-status="{t['status']}"><h2>작업 요청: {e(t['title'])}</h2><p class="st {t['status']}">상태: {t['status']} ({TS[t['status']]})</p><p>{e(t['summary'])}</p><p class="go"><a href="tasks/{t['id']}/request.md">요청 읽기 (request.md)</a></p><pre>{e(t['body'])}</pre></article>'''
 (R/'index.html').write_text(f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>게시물 전달함</title><link rel="alternate" type="application/json" href="posts.json"><link rel="alternate" type="text/plain" href="llms.txt">
 <style>:root{{color-scheme:light}}body{{margin:0 auto;max-width:860px;padding:28px 18px 60px;background:#fff;color:#1a1a1a;font:17px/1.65 system-ui,"Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}}h1{{font-size:30px;margin:0 0 8px}}h2{{font-size:24px;margin:0}}h3{{font-size:17px;margin:24px 0 8px}}a{{color:#1a1a1a}}article{{border-top:3px solid #1a1a1a;margin-top:44px;padding-top:22px}}p{{margin:8px 0}}.st{{display:inline-block;padding:2px 10px;font-weight:700;background:#ffe066}}.st.hold{{background:#ffb3ab}}.st.done{{background:#e4e4e4}}.go a{{display:inline-block;margin:4px 14px 4px 0;padding:8px 0;font-weight:700}}article ol{{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}}img{{display:block;width:100%;aspect-ratio:4/5;object-fit:contain;border:1px solid #ccc;box-sizing:border-box}}li span{{font-size:15px}}pre{{white-space:pre-wrap;font:inherit;border:1px solid #ccc;padding:14px;margin:0}}</style></head><body>
-<h1>게시물 전달함</h1><p>게시물 자료를 받아 인스타그램에 옮겨 올리기 위한 사이트입니다.</p>
+<h1>게시물 전달함</h1><p>사용자가 맡긴 작업 요청과 게시물 자료를 모아 둔 사이트입니다.</p>
 <h3>규칙</h3><ol>{''.join('<li>'+e(r)+'</li>' for r in RULES)}</ol>
 <p>목록 파일: <a href="posts.json">posts.json</a>, <a href="llms.txt">llms.txt</a></p>
-<main>{''.join(map(card,posts))}</main></body></html>''')
+<main>{''.join(map(tcard,tasks))}{''.join(map(card,posts))}</main></body></html>''')
 print(*(f"{p['id']} {p['status']} {len(p['media'])}" for p in posts),sep='\n')
