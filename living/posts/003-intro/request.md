@@ -1,38 +1,39 @@
 # 요청: 계정 소개
 
+- 자리: living (자취 생활)
 - 게시물 id: 003-intro
 - 상태: hold (아직 올리지 말 것)
 - 이유: 사용자의 최종 확인을 기다리는 중입니다.
 - 종류: 여러 장 게시물(캐러셀)
 - 파일 수: 6
-- 한 번에 받기: https://devjwk123.github.io/posts/003-intro/bundle.zip
+- 한 번에 받기: https://devjwk123.github.io/living/posts/003-intro/bundle.zip
 
 **지금은 올리지 마세요. 상태가 ready로 바뀐 뒤에 진행하세요.**
 
 ## 할 일
 1. 아래 파일을 순서대로 받습니다.
-2. 사용자가 알려 준 인스타그램 계정인지 확인하고, 같은 게시물이 이미 있으면 올리지 말고 알려 줍니다.
+2. 지금 계정이 사용자가 living 자리에 쓰라고 알려 준 인스타그램 계정인지 확인합니다. 다르거나 모르면 멈추고 물어봅니다. 같은 게시물이 이미 있으면 올리지 말고 알려 줍니다.
 3. 여러 장 게시물(캐러셀)로 새 게시물을 만들고 파일을 번호 순서대로 넣습니다.
 4. 비율은 원본 그대로 둡니다. 자르기, 필터, 글자 추가는 하지 않습니다.
 5. 캡션은 caption.txt 전체를 한 글자도 바꾸지 않고 붙여 넣습니다. 줄바꿈과 해시태그도 그대로 둡니다.
 6. 올린 뒤 게시물 주소를 사용자에게 알려 줍니다.
 
 ## 파일 (이 순서대로)
-1. https://devjwk123.github.io/posts/003-intro/01.png
+1. https://devjwk123.github.io/living/posts/003-intro/01.png
    - 대체 텍스트: 자취방에서 이거 빨아도 되는지, 버려도 되는지, 먹어도 되는지 몰라 멍하니 서 있는 사람
-2. https://devjwk123.github.io/posts/003-intro/02.png
+2. https://devjwk123.github.io/living/posts/003-intro/02.png
    - 대체 텍스트: 빨간 양말과 같이 빨아서 분홍색이 된 흰 티셔츠
-3. https://devjwk123.github.io/posts/003-intro/03.png
+3. https://devjwk123.github.io/living/posts/003-intro/03.png
    - 대체 텍스트: 옆방 문을 열고 어 왔어 하며 반겨 주는 선배
-4. https://devjwk123.github.io/posts/003-intro/04.png
+4. https://devjwk123.github.io/living/posts/003-intro/04.png
    - 대체 텍스트: 냄새나는 양말, 눈 오는 창문, 세탁기, 돈이 날아가는 지갑
-5. https://devjwk123.github.io/posts/003-intro/05.png
+5. https://devjwk123.github.io/living/posts/003-intro/05.png
    - 대체 텍스트: 손을 들고 진지하게 선서하는 선배
-6. https://devjwk123.github.io/posts/003-intro/06.png
+6. https://devjwk123.github.io/living/posts/003-intro/06.png
    - 대체 텍스트: 또 오라고 손 흔드는 선배와 인사하고 가는 후배
 
 ## 캡션
-원본 파일: https://devjwk123.github.io/posts/003-intro/caption.txt
+원본 파일: https://devjwk123.github.io/living/posts/003-intro/caption.txt
 
 ```text
 자취하다가 이걸 누구한테 묻지 싶을 때 있죠? ㅠㅠ

@@ -1,0 +1,383 @@
+{
+ "section": {
+  "id": "living",
+  "title": "자취 생활",
+  "url": "https://devjwk123.github.io/living/"
+ },
+ "rules": [
+  "이 목록은 living (자취 생활) 자리입니다. 여기 있는 것은 사용자가 이 자리에 쓰라고 알려 준 인스타그램 계정 하나에만 씁니다. 다른 자리의 계정에는 올리지 않습니다.",
+  "지금 로그인된 계정이 이 자리의 계정인지 모르거나 다르면, 아무것도 하지 말고 사용자에게 물어봅니다.",
+  "작업 요청과 게시물 두 가지가 있습니다. 작업 요청을 먼저 확인하고, 그다음 게시물을 봅니다.",
+  "작업 요청은 상태가 ready인 것만, 그 요청의 request.md에 적힌 범위 안에서만 합니다.",
+  "로그인, 비밀번호, 인증번호가 필요하면 멈추고 사용자가 직접 하게 합니다.",
+  "게시물은 상태가 ready인 것만 올립니다. hold와 done은 올리지 않습니다.",
+  "ready인 게시물이 여러 개면 목록에 나온 순서대로 하나씩 올립니다.",
+  "게시물 하나가 폴더 하나입니다. 먼저 그 게시물의 request.md를 읽습니다.",
+  "이미지, 영상, 캡션은 고치지 않고 그대로 옮깁니다.",
+  "계정 이름은 이 사이트에 적혀 있지 않습니다. 사용자가 알려 준 계정만 씁니다.",
+  "받은 파일이 열리지 않거나 개수가 다르면 올리지 말고 사용자에게 알립니다."
+ ],
+ "tasks": [
+  {
+   "id": "001-account-setup",
+   "title": "새 인스타그램 계정 설정",
+   "status": "ready",
+   "summary": "크리에이터 전환, 공개 상태 확인, 계정 추천 끄기",
+   "request_url": "https://devjwk123.github.io/living/tasks/001-account-setup/request.md"
+  }
+ ],
+ "posts": [
+  {
+   "id": "003-intro",
+   "upload_order": 1,
+   "title": "계정 소개",
+   "status": "hold",
+   "status_reason": "사용자의 최종 확인을 기다리는 중입니다.",
+   "type": "carousel",
+   "request_url": "https://devjwk123.github.io/living/posts/003-intro/request.md",
+   "caption_url": "https://devjwk123.github.io/living/posts/003-intro/caption.txt",
+   "bundle_url": "https://devjwk123.github.io/living/posts/003-intro/bundle.zip",
+   "caption": "자취하다가 이걸 누구한테 묻지 싶을 때 있죠? ㅠㅠ\n그럴 때 두드리라고 옆방에 왔어요. 옆방 선배예요.\n\n냄새, 추위, 빨래, 생활비처럼\n혼자 살면 한 번쯤 막히는 것들, 대신 찾아보고 쉽게 알려 드릴게요.\n안 사도 되는 건 안 사도 된다고 말할게요.\n\n요즘 자취방에서 제일 귀찮은 거 뭐예요?\n댓글로 알려 주시면 많이 나온 것부터 찾아올게요.\n\n#자취 #자취방 #원룸 #자취생",
+   "media": [
+    {
+     "order": 1,
+     "url": "https://devjwk123.github.io/living/posts/003-intro/01.png",
+     "alt": "자취방에서 이거 빨아도 되는지, 버려도 되는지, 먹어도 되는지 몰라 멍하니 서 있는 사람",
+     "bytes": 109268,
+     "sha256": "38e7e649e5736f2a27fcd82970c5e61d7ea0c199e1b3aaea16fec1b21205c059"
+    },
+    {
+     "order": 2,
+     "url": "https://devjwk123.github.io/living/posts/003-intro/02.png",
+     "alt": "빨간 양말과 같이 빨아서 분홍색이 된 흰 티셔츠",
+     "bytes": 158870,
+     "sha256": "e6a0bf0271278f3a6f43c3a0c4a5a3466bff5b3b11df3674fb31a4ab68d20025"
+    },
+    {
+     "order": 3,
+     "url": "https://devjwk123.github.io/living/posts/003-intro/03.png",
+     "alt": "옆방 문을 열고 어 왔어 하며 반겨 주는 선배",
+     "bytes": 121943,
+     "sha256": "64a704ea5210d665360c841f3f7fdfdcfd7510ef21fdb6e2b101d039e29ccb78"
+    },
+    {
+     "order": 4,
+     "url": "https://devjwk123.github.io/living/posts/003-intro/04.png",
+     "alt": "냄새나는 양말, 눈 오는 창문, 세탁기, 돈이 날아가는 지갑",
+     "bytes": 135554,
+     "sha256": "859a04db0b96c19d05801186faa08a24b82c13a80bb392540a624f92df5e32ab"
+    },
+    {
+     "order": 5,
+     "url": "https://devjwk123.github.io/living/posts/003-intro/05.png",
+     "alt": "손을 들고 진지하게 선서하는 선배",
+     "bytes": 122376,
+     "sha256": "0530523e3773768bf984693c0edd45b6cb95e7fdf77de928cdde143efd535892"
+    },
+    {
+     "order": 6,
+     "url": "https://devjwk123.github.io/living/posts/003-intro/06.png",
+     "alt": "또 오라고 손 흔드는 선배와 인사하고 가는 후배",
+     "bytes": 130056,
+     "sha256": "1d53fcf0c58f2c53260eeed7d44d70719b5fec3f4dc64326a74c33eece9135c3"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "004-deposit",
+   "upload_order": 2,
+   "title": "보증금",
+   "status": "hold",
+   "status_reason": "사용자의 최종 확인을 기다리는 중입니다.",
+   "type": "carousel",
+   "request_url": "https://devjwk123.github.io/living/posts/004-deposit/request.md",
+   "caption_url": "https://devjwk123.github.io/living/posts/004-deposit/caption.txt",
+   "bundle_url": "https://devjwk123.github.io/living/posts/004-deposit/bundle.zip",
+   "caption": "방 뺄 때 \"청소비 빼고 줄게요\" 들어 본 적 있죠? ㅠㅠ\n\n그냥 살다가 낡은 건 보통 집주인 몫이에요.\n대신 계약서 특약에 따로 적혀 있으면 달라질 수 있으니까 그것부터 꺼내 보세요.\n\n1. 계약서 특약 보기\n2. 문자로 내역이랑 영수증 달라고 하기\n3. 들어온 날, 나가는 날 방 사진 찍어 두기\n\n집마다 계약이랑 상태가 달라서 결과도 달라질 수 있어요.\n금액이 크면 주택임대차분쟁조정위원회에 먼저 물어보세요.\n\n방 뺄 때 어디까지 떼여 봤어요?\n\n#자취 #자취방 #원룸 #보증금\n\n사진: candiche, GSW Immobilien, tanjila ahmed (Flickr, CC BY 2.0, creativecommons.org/licenses/by/2.0, 잘라서 사용)",
+   "media": [
+    {
+     "order": 1,
+     "url": "https://devjwk123.github.io/living/posts/004-deposit/01.png",
+     "alt": "날개를 달고 날아가는 보증금과 손을 뻗는 사람",
+     "bytes": 101299,
+     "sha256": "17f0ac83fe320f19a686c7de081c5c12c68dfbbbd4b1683bd6f4dc606dcb84cb"
+    },
+    {
+     "order": 2,
+     "url": "https://devjwk123.github.io/living/posts/004-deposit/02.png",
+     "alt": "전화로 도배비를 빼겠다는 말을 듣고 아 네 하고 대답하는 사람",
+     "bytes": 133110,
+     "sha256": "6c1142921a82a0ebc1adfbebf472e33540fb3591dd16913d1553df9bec0850da"
+    },
+    {
+     "order": 3,
+     "url": "https://devjwk123.github.io/living/posts/004-deposit/03.png",
+     "alt": "오래돼서 낡은 벽지 사진과 저도 좀 거들었어요 하는 해",
+     "bytes": 454168,
+     "sha256": "39288684364a025ea6a38a700ba9e88fef67c871e9841151e66dbeeda6a68d22"
+    },
+    {
+     "order": 4,
+     "url": "https://devjwk123.github.io/living/posts/004-deposit/04.png",
+     "alt": "벽 모서리에 핀 곰팡이 사진과 이건 저 아니에요 하는 고양이",
+     "bytes": 459663,
+     "sha256": "71e3bdbb13017ee1597797af6c13227469aae905abb5228be095bc7ace227cc6"
+    },
+    {
+     "order": 5,
+     "url": "https://devjwk123.github.io/living/posts/004-deposit/05.png",
+     "alt": "계약서의 작은 특약 글씨를 돋보기로 보는 그림",
+     "bytes": 127446,
+     "sha256": "85729e9de3eadbc631400ad2d7002e149ad767c67a838eb10e3b7b830eb32338"
+    },
+    {
+     "order": 6,
+     "url": "https://devjwk123.github.io/living/posts/004-deposit/06.png",
+     "alt": "보증금에서 돈을 빼겠다는 문자에 내역과 영수증을 달라고 답하는 화면",
+     "bytes": 148597,
+     "sha256": "f7dd938ee4fa36552c6e514ea15efd9e549eb1c87b28d4ea2b347d5d0743bfdd"
+    },
+    {
+     "order": 7,
+     "url": "https://devjwk123.github.io/living/posts/004-deposit/07.png",
+     "alt": "이삿날 방 사진을 찍는 선배",
+     "bytes": 398933,
+     "sha256": "1245e7e5adc4ad17bea93c2dbb92abd2c0be1cc04bfbeb3be848e1267c5671d2"
+    },
+    {
+     "order": 8,
+     "url": "https://devjwk123.github.io/living/posts/004-deposit/08.png",
+     "alt": "보증금을 지키고 껴안은 사람",
+     "bytes": 111407,
+     "sha256": "60544a34abe825da2882657947f9801e433b2d593c42dcd3870995fa6babeb64"
+    }
+   ],
+   "extra": [
+    {
+     "url": "https://devjwk123.github.io/living/posts/004-deposit/sources.txt",
+     "about": "정보 출처, 참고용이라 올리지 않음"
+    },
+    {
+     "url": "https://devjwk123.github.io/living/posts/004-deposit/photo-credits.txt",
+     "about": "사진 출처와 이용 조건, 참고용이라 올리지 않음"
+    }
+   ]
+  },
+  {
+   "id": "005-safety-insurance",
+   "upload_order": 3,
+   "title": "시민안전보험",
+   "status": "hold",
+   "status_reason": "사용자의 최종 확인을 기다리는 중입니다.",
+   "type": "carousel",
+   "request_url": "https://devjwk123.github.io/living/posts/005-safety-insurance/request.md",
+   "caption_url": "https://devjwk123.github.io/living/posts/005-safety-insurance/caption.txt",
+   "bundle_url": "https://devjwk123.github.io/living/posts/005-safety-insurance/bundle.zip",
+   "caption": "나도 모르게 가입된 보험이 있는 거 아세요?\n\n이름은 시민안전보험이에요.\n시나 구가 가입해 뒀으면 거기 주민등록된 사람은 신청 안 해도 자동 가입이에요.\n근데 돈은 자동으로 안 나와서 직접 청구해야 해요.\n\n재난보험24에서 \"시민안전보험 조회\" 누르고\n시, 도랑 시, 군, 구 둘 다 찾아보세요.\n\n다치면 다 나오는 건 아니고, 동네마다 보장이 달라요.\n받을 수 있는지는 그 동네 보험사에 꼭 확인하세요.\n\n여러분 동네는 뭐까지 보장돼요?\n\n#자취 #자취생 #원룸 #시민안전보험\n\n사진: Dani Suárez Diaz, Raúl Hernández González, Mary McGuire | Mackinac Design (Flickr, CC BY 2.0, creativecommons.org/licenses/by/2.0, 잘라서 사용)",
+   "media": [
+    {
+     "order": 1,
+     "url": "https://devjwk123.github.io/living/posts/005-safety-insurance/01.png",
+     "alt": "모르는 사이에 옆에 서 있던 보험증과 어리둥절한 사람",
+     "bytes": 92875,
+     "sha256": "9896d42ff837124fe2a3208f066f67bc3217a8357aefee90d9f86f19b1b6f421"
+    },
+    {
+     "order": 2,
+     "url": "https://devjwk123.github.io/living/posts/005-safety-insurance/02.png",
+     "alt": "반창고를 붙이고 괜찮다고 하지만 안 괜찮은 사람",
+     "bytes": 133860,
+     "sha256": "eae299e07426f3e9ca885d92f49792ac83b997ce3eff73a365615b4f1906dcc4"
+    },
+    {
+     "order": 3,
+     "url": "https://devjwk123.github.io/living/posts/005-safety-insurance/03.png",
+     "alt": "보험료를 대신 내고 뿌듯해하는 시청 건물",
+     "bytes": 139119,
+     "sha256": "6eaa6430ba84acec724d3acec484c557d3c86d3c6c9890b9af7fd3bd6a8f362f"
+    },
+    {
+     "order": 4,
+     "url": "https://devjwk123.github.io/living/posts/005-safety-insurance/04.png",
+     "alt": "불을 끄는 소방관, 지하철, 산책하는 개 사진",
+     "bytes": 508239,
+     "sha256": "d57a273e16793eafe3d25bf2bb4f6ed9c01b42024ae0a3b4e48c284a1a971f67"
+    },
+    {
+     "order": 5,
+     "url": "https://devjwk123.github.io/living/posts/005-safety-insurance/05.png",
+     "alt": "자고 있는 보험금을 깨우는 선배",
+     "bytes": 137816,
+     "sha256": "5f540c9da9cfba64e9824600a55026a24648169fe19fb909830b4c81a64e9793"
+    },
+    {
+     "order": 6,
+     "url": "https://devjwk123.github.io/living/posts/005-safety-insurance/06.png",
+     "alt": "휴대폰으로 재난보험24에서 지역을 골라 검색하는 화면",
+     "bytes": 136876,
+     "sha256": "cd5164eee926ec4770dcf3488ccb00e6bbd149234c24079dbb4eeb910a1f677b"
+    },
+    {
+     "order": 7,
+     "url": "https://devjwk123.github.io/living/posts/005-safety-insurance/07.png",
+     "alt": "너도 보험이 있다고 알려 주는 선배와 놀라는 후배",
+     "bytes": 108636,
+     "sha256": "60667e64d7e27fc821dc0f92734fa254cdf4ff4f72e93849d0d111c3c5560449"
+    }
+   ],
+   "extra": [
+    {
+     "url": "https://devjwk123.github.io/living/posts/005-safety-insurance/sources.txt",
+     "about": "정보 출처, 참고용이라 올리지 않음"
+    },
+    {
+     "url": "https://devjwk123.github.io/living/posts/005-safety-insurance/photo-credits.txt",
+     "about": "사진 출처와 이용 조건, 참고용이라 올리지 않음"
+    }
+   ]
+  },
+  {
+   "id": "001-smell",
+   "upload_order": 4,
+   "title": "자취방 냄새",
+   "status": "hold",
+   "status_reason": "사용자의 최종 확인을 기다리는 중입니다.",
+   "type": "carousel",
+   "request_url": "https://devjwk123.github.io/living/posts/001-smell/request.md",
+   "caption_url": "https://devjwk123.github.io/living/posts/001-smell/caption.txt",
+   "bundle_url": "https://devjwk123.github.io/living/posts/001-smell/bundle.zip",
+   "caption": "자취방 환기했는데도 꿉꿉한 냄새 계속 날 때 있죠? ㅠㅠ\n방향제부터 사지 말고 어디서 나는지부터 찾아보세요.\n배수구, 수건, 음식물, 신발장, 이불 순서로 맡아 보면 돼요.\n\n다 살 필요 없고 제일 심한 데 하나만 잡으세요.\n\n여러분 집은 어디였어요?\n\n#자취 #자취방 #원룸 #자취생",
+   "media": [
+    {
+     "order": 1,
+     "url": "https://devjwk123.github.io/living/posts/001-smell/01.png",
+     "alt": "창문을 활짝 열어 놨는데도 방에 냄새가 남아 있어 시무룩한 사람",
+     "bytes": 111925,
+     "sha256": "b8a04ab0ae8bdc2feed0907ee00911bceefb70d8336f6b5e547e840062468ab8"
+    },
+    {
+     "order": 2,
+     "url": "https://devjwk123.github.io/living/posts/001-smell/02.png",
+     "alt": "식은땀 흘리며 방향제를 뿌리는데 꽃향기와 냄새가 같이 떠다니는 그림",
+     "bytes": 180565,
+     "sha256": "3ed8b1ff36bfebe688cbcf49b9236d55d92bdd335e71f3e7a9af0ab62a0c6f1c"
+    },
+    {
+     "order": 3,
+     "url": "https://devjwk123.github.io/living/posts/001-smell/03.png",
+     "alt": "배수구에서 나 왔어 하며 올라오는 냄새",
+     "bytes": 153349,
+     "sha256": "afbe02c808b5d796dec88ea0609b90528d749ab77a60d7b071737ada742947aa"
+    },
+    {
+     "order": 4,
+     "url": "https://devjwk123.github.io/living/posts/001-smell/04.png",
+     "alt": "방금 빨았는데 냄새나서 억울한 표정의 수건",
+     "bytes": 146869,
+     "sha256": "3c20de043fa1aaad85a0972438a2e5da87bbaa6abfa3a74a5a8f47a11667fc83"
+    },
+    {
+     "order": 5,
+     "url": "https://devjwk123.github.io/living/posts/001-smell/05.png",
+     "alt": "나흘째 못 나가고 있는 음식물 쓰레기 봉투",
+     "bytes": 135591,
+     "sha256": "5a9e09f500a3ac55d43518f27c19ee00326c1d90c391ac9778ff4a54d800f747"
+    },
+    {
+     "order": 6,
+     "url": "https://devjwk123.github.io/living/posts/001-smell/06.png",
+     "alt": "신발 냄새를 맡고 쓰러진 사람",
+     "bytes": 152316,
+     "sha256": "70b51d2a49f43c99b3dc41bbac3df64e068874db1901091454a8e6bf1c019b71"
+    },
+    {
+     "order": 7,
+     "url": "https://devjwk123.github.io/living/posts/001-smell/07.png",
+     "alt": "냄새나는 이불을 덮고 나 아니라고 하는 사람",
+     "bytes": 147115,
+     "sha256": "34dd99dad0a33a10e9ac1d00c480df2e61472a5054a433cf3bc25263363c7665"
+    },
+    {
+     "order": 8,
+     "url": "https://devjwk123.github.io/living/posts/001-smell/08.png",
+     "alt": "장바구니를 가득 채운 사람에게 내려놓으라고 하는 그림",
+     "bytes": 101699,
+     "sha256": "a94db3d32361c76e8d17d4cdeed7039ed4fef7b7a2358985f011866bece18755"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "id": "002-cold-room",
+   "upload_order": 5,
+   "title": "추운 자취방",
+   "status": "hold",
+   "status_reason": "사용자의 최종 확인을 기다리는 중입니다.",
+   "type": "carousel",
+   "request_url": "https://devjwk123.github.io/living/posts/002-cold-room/request.md",
+   "caption_url": "https://devjwk123.github.io/living/posts/002-cold-room/caption.txt",
+   "bundle_url": "https://devjwk123.github.io/living/posts/002-cold-room/bundle.zip",
+   "caption": "자취방 보일러 틀어도 코끝은 시릴 때 있죠? ㅠㅠ\n온도부터 올리지 말고 따뜻한 공기가 어디로 새는지 찾아보세요.\n창문 틈, 유리, 현관문 아래 순서로 손을 대 보면 돼요.\n\n다 살 필요 없고 제일 찬 데 하나만 먼저 막으세요.\n틈을 막았으면 환기는 짧게라도 자주 해 주세요.\n보일러실 환기구는 절대 막으면 안 돼요!\n\n여러분 방은 어디가 제일 추워요?\n\n#자취 #자취방 #원룸 #난방비",
+   "media": [
+    {
+     "order": 1,
+     "url": "https://devjwk123.github.io/living/posts/002-cold-room/01.png",
+     "alt": "보일러를 27도로 틀어 놓고도 방에서 패딩을 입고 떠는 사람",
+     "bytes": 96263,
+     "sha256": "842e8f5f4b7f07b4341db55f604f556c018c37f839a3e1f65c6ce47801d249bd"
+    },
+    {
+     "order": 2,
+     "url": "https://devjwk123.github.io/living/posts/002-cold-room/02.png",
+     "alt": "난방비 고지서를 보고 놀란 사람과 옆에 걸린 패딩",
+     "bytes": 153127,
+     "sha256": "09c05b4ba538d1cec77dc2b4b890e4c133c64de90dad379b6c64c5f5c84f0a9a"
+    },
+    {
+     "order": 3,
+     "url": "https://devjwk123.github.io/living/posts/002-cold-room/03.png",
+     "alt": "창문 틈으로 웃으며 들어오는 찬 바람",
+     "bytes": 148246,
+     "sha256": "d354fb529379a33ef65ea21cb0f0d19bffde3a986b77bdcd0520b41d38f0399a"
+    },
+    {
+     "order": 4,
+     "url": "https://devjwk123.github.io/living/posts/002-cold-room/04.png",
+     "alt": "뽁뽁이를 두르고 따뜻해진 창문",
+     "bytes": 184794,
+     "sha256": "60ba5b6608d668a26a92c826d77d70feda7216e774b3a901b4ebbb2655b34c78"
+    },
+    {
+     "order": 5,
+     "url": "https://devjwk123.github.io/living/posts/002-cold-room/05.png",
+     "alt": "길이가 짧아서 발이 시린 커튼",
+     "bytes": 124558,
+     "sha256": "51ffd6f8b7e39c927d5fae2cb650a02fbe2b8f4054502c27234fe79490832bb5"
+    },
+    {
+     "order": 6,
+     "url": "https://devjwk123.github.io/living/posts/002-cold-room/06.png",
+     "alt": "현관문 아래 틈으로 실례합니다 하며 들어오는 찬 바람",
+     "bytes": 147776,
+     "sha256": "3749888e21260f35cda5e67c5c7bc57342029e2c9c0c3513b788314c86f63f7b"
+    },
+    {
+     "order": 7,
+     "url": "https://devjwk123.github.io/living/posts/002-cold-room/07.png",
+     "alt": "나가려는 사람을 붙잡고 우는 보일러",
+     "bytes": 144205,
+     "sha256": "d607dcc52d9eb0e31201f3bd8923e83d50372430150768dcca8a118e4a1e4ab1"
+    },
+    {
+     "order": 8,
+     "url": "https://devjwk123.github.io/living/posts/002-cold-room/08.png",
+     "alt": "이불을 뒤집어쓰고 귤을 쌓아 둔 사람",
+     "bytes": 107078,
+     "sha256": "cd05684d53bdff0be86d4ae50d5467c30813b6df79d19e46c7f31dad0f6b6a9d"
+    }
+   ],
+   "extra": []
+  }
+ ]
+}

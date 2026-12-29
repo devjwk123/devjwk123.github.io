@@ -1,17 +1,18 @@
 # 요청: 시민안전보험
 
+- 자리: living (자취 생활)
 - 게시물 id: 005-safety-insurance
 - 상태: hold (아직 올리지 말 것)
 - 이유: 사용자의 최종 확인을 기다리는 중입니다.
 - 종류: 여러 장 게시물(캐러셀)
 - 파일 수: 7
-- 한 번에 받기: https://devjwk123.github.io/posts/005-safety-insurance/bundle.zip
+- 한 번에 받기: https://devjwk123.github.io/living/posts/005-safety-insurance/bundle.zip
 
 **지금은 올리지 마세요. 상태가 ready로 바뀐 뒤에 진행하세요.**
 
 ## 할 일
 1. 아래 파일을 순서대로 받습니다.
-2. 사용자가 알려 준 인스타그램 계정인지 확인하고, 같은 게시물이 이미 있으면 올리지 말고 알려 줍니다.
+2. 지금 계정이 사용자가 living 자리에 쓰라고 알려 준 인스타그램 계정인지 확인합니다. 다르거나 모르면 멈추고 물어봅니다. 같은 게시물이 이미 있으면 올리지 말고 알려 줍니다.
 3. 여러 장 게시물(캐러셀)로 새 게시물을 만들고 파일을 번호 순서대로 넣습니다.
 4. 비율은 원본 그대로 둡니다. 자르기, 필터, 글자 추가는 하지 않습니다.
 5. 캡션은 caption.txt 전체를 한 글자도 바꾸지 않고 붙여 넣습니다. 줄바꿈과 해시태그도 그대로 둡니다.
@@ -19,25 +20,25 @@
 - 추가: 카드 아래의 작은 사진 출처 글씨와 캡션의 "사진:" 줄은 이용 조건이라 지우거나 자르면 안 됩니다.
 
 ## 파일 (이 순서대로)
-1. https://devjwk123.github.io/posts/005-safety-insurance/01.png
+1. https://devjwk123.github.io/living/posts/005-safety-insurance/01.png
    - 대체 텍스트: 모르는 사이에 옆에 서 있던 보험증과 어리둥절한 사람
-2. https://devjwk123.github.io/posts/005-safety-insurance/02.png
+2. https://devjwk123.github.io/living/posts/005-safety-insurance/02.png
    - 대체 텍스트: 반창고를 붙이고 괜찮다고 하지만 안 괜찮은 사람
-3. https://devjwk123.github.io/posts/005-safety-insurance/03.png
+3. https://devjwk123.github.io/living/posts/005-safety-insurance/03.png
    - 대체 텍스트: 보험료를 대신 내고 뿌듯해하는 시청 건물
-4. https://devjwk123.github.io/posts/005-safety-insurance/04.png
+4. https://devjwk123.github.io/living/posts/005-safety-insurance/04.png
    - 대체 텍스트: 불을 끄는 소방관, 지하철, 산책하는 개 사진
-5. https://devjwk123.github.io/posts/005-safety-insurance/05.png
+5. https://devjwk123.github.io/living/posts/005-safety-insurance/05.png
    - 대체 텍스트: 자고 있는 보험금을 깨우는 선배
-6. https://devjwk123.github.io/posts/005-safety-insurance/06.png
+6. https://devjwk123.github.io/living/posts/005-safety-insurance/06.png
    - 대체 텍스트: 휴대폰으로 재난보험24에서 지역을 골라 검색하는 화면
-7. https://devjwk123.github.io/posts/005-safety-insurance/07.png
+7. https://devjwk123.github.io/living/posts/005-safety-insurance/07.png
    - 대체 텍스트: 너도 보험이 있다고 알려 주는 선배와 놀라는 후배
-- 추가 문서: https://devjwk123.github.io/posts/005-safety-insurance/sources.txt (정보 출처, 참고용이라 올리지 않음)
-- 추가 문서: https://devjwk123.github.io/posts/005-safety-insurance/photo-credits.txt (사진 출처와 이용 조건, 참고용이라 올리지 않음)
+- 추가 문서: https://devjwk123.github.io/living/posts/005-safety-insurance/sources.txt (정보 출처, 참고용이라 올리지 않음)
+- 추가 문서: https://devjwk123.github.io/living/posts/005-safety-insurance/photo-credits.txt (사진 출처와 이용 조건, 참고용이라 올리지 않음)
 
 ## 캡션
-원본 파일: https://devjwk123.github.io/posts/005-safety-insurance/caption.txt
+원본 파일: https://devjwk123.github.io/living/posts/005-safety-insurance/caption.txt
 
 ```text
 나도 모르게 가입된 보험이 있는 거 아세요?
