@@ -1,6 +1,11 @@
 정보를 확인한 곳 (참고용, 올리지 않음)
+확인한 날: 2026-12-30
 
-- 자동 가입, 직접 청구, 3년, 시·도와 시·군·구: https://eiec.kdi.re.kr/policy/materialView.do?num=288882
-- 보장 내용과 한도: https://khan.co.kr/article/202611011555001
+- 자동 가입, 직접 청구, 3년, 등본, 시·도와 시·군·구 둘 다 확인, 한도 소진(금융감독원 자료 요약): https://eiec.kdi.re.kr/policy/materialView.do?num=288882
+- 보험사에 청구, 사고 난 날 주소 기준, 다친 치료비와 개 물림은 동네마다 다름, 감염병 제외(금융감독원 안내를 전한 기사): https://www.asiatoday.co.kr/kn/view.php?key=20261101010000192 , https://www.dailian.co.kr/news/view/1709078/%EC%9E%90%EB%8F%99-%EA%B0%80%EC%9E%85%EB%90%98%EB%8A%94-%EC%8B%9C%EB%AF%BC%EC%95%88%EC%A0%84%EB%B3%B4%ED%97%98%EA%B8%88%EA%B0%90%EC%9B%90-%EB%B3%B4%ED%97%98-2026
+- 조회 순서와 결과 화면(직접 열어서 확인, 연도, 시도, 시군구, 본청, 보험사 번호): https://www.ins24.go.kr/safeInsrnc/search/list.do
+- 청구 순서, 15세 미만 사망 제외, 3년: https://www.ins24.go.kr/safeInsrnc/intro/view.do
+- 감염병 제외, 필요한 서류(서울시): https://news.seoul.go.kr/safe/insurance-qna
+- 다친 치료비를 주는 동네 예시(하남시): https://www.hanam.go.kr/www/contents.do?key=6100
 - 개 물림 보장 예시(안양시): https://www.anyang.go.kr/main/contents.do?key=5146
-- 우리 동네 조회: https://www.ins24.go.kr/safeInsrnc/search/list.do
+- 보장 내용과 한도: https://khan.co.kr/article/202611011555001

@@ -1,7 +1,15 @@
 정보를 확인한 곳 (참고용, 올리지 않음)
+확인한 날: 2026-12-30
 
-- 살다가 낡은 것과 특약: https://adrhome.reb.or.kr/adrhome/reb/LO010100/bbs/View.do?Key=10404000000002022101718&boardIdx=30&boardNo=11
-- 원상회복 범위는 하나씩 따져 정함: https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=629&ccfNo=4&cciNo=2&cnpClsNo=1
-- 집주인 몫과 세입자 몫 예시, 곰팡이: https://lawtalknews.co.kr/article/XSE3M3Z0BIH2
-- 청소비와 특약(2019년 부동산 업체 대표 의견): https://www.inews24.com/view/1185901
+- 평범하게 써서 낡은 것은 특약이 없으면 집주인 부담, 특약은 범위가 구체적이거나 말로 분명히 합의해야 함: https://adrhome.reb.or.kr/adrhome/reb/LO010100/bbs/View.do?Key=10404000000002022101718&boardIdx=30&boardNo=11
+- 평범하게 써서 더러워진 정도면 도배비, 청소비를 안 물어줘도 되고, 험하게 쓰거나 관리를 크게 안 했으면 물어줄 수 있음(법제처 생활법령, 2012년 해설, 1999년 판결 인용): https://www.easylaw.go.kr/CSP/SolomonRetrieve.laf?trialNo=1004&topMenu=serviceUl6&sortType=REGDT
+- 바꿔 단 것은 원래대로, 범위는 하나씩 따져 정함: https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=629&ccfNo=4&cciNo=2&cnpClsNo=1
+- 특약이 분명하지 않았던 실제 조정 사례(84~85쪽): https://www.hldcc.or.kr/arrFormat/arrCaseList.pdf
+- 조정 신청 방법, 60일(30일 연장 가능), 상대가 거부하면 끝남: https://adrhome.reb.or.kr/adrhome/reb/LO010100/03/10301000000002022101316
+- 수수료: https://adrhome.reb.or.kr/adrhome/reb/LO010100/03/10302000000002022101718
+- 전화와 상담 시간: https://adrhome.reb.or.kr/adrhome/reb/main
+
+공식 자료로 확인하지 못한 것 (캡션에는 안 씀, 카드 3번, 4번에는 있음)
+- 햇빛에 바랜 벽지, 닳은 장판, 담배 얼룩, 반려동물 자국, 환기를 안 해서 생긴 곰팡이 같은 하나하나의 예시는 법률 뉴스에서만 확인함: https://lawtalknews.co.kr/article/XSE3M3Z0BIH2
+- 청소비 특약(5번 카드, 2019년 부동산 업체 대표 의견): https://www.inews24.com/view/1185901
 - 입주 때 사진, 분쟁조정: https://landvalueup.hankyung.com/valueupguide-20260819-0700/
