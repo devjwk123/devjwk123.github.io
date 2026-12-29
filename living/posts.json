@@ -24,6 +24,13 @@
    "status": "ready",
    "summary": "크리에이터 전환, 공개 상태 확인, 계정 추천 끄기",
    "request_url": "https://devjwk123.github.io/living/tasks/001-account-setup/request.md"
+  },
+  {
+   "id": "002-profile-photo",
+   "title": "프로필 사진 바꾸기",
+   "status": "ready",
+   "summary": "profile.png를 이 자리 계정의 프로필 사진으로 설정",
+   "request_url": "https://devjwk123.github.io/living/tasks/002-profile-photo/request.md"
   }
  ],
  "posts": [

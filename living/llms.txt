@@ -20,6 +20,8 @@
 ## 작업 요청
 - [ready] 새 인스타그램 계정 설정: 크리에이터 전환, 공개 상태 확인, 계정 추천 끄기
   - 요청: https://devjwk123.github.io/living/tasks/001-account-setup/request.md
+- [ready] 프로필 사진 바꾸기: profile.png를 이 자리 계정의 프로필 사진으로 설정
+  - 요청: https://devjwk123.github.io/living/tasks/002-profile-photo/request.md
 
 ## 게시물
 - [hold] 계정 소개 (여러 장 게시물(캐러셀), 파일 6개)
