@@ -16,19 +16,19 @@
    "id": "001-smell",
    "title": "자취방 냄새",
    "status": "hold",
-   "status_reason": "광고 표시 문구와 상품 링크가 아직 확정되지 않았습니다.",
+   "status_reason": "사용자의 최종 확인을 기다리는 중입니다.",
    "type": "carousel",
    "request_url": "https://devjwk123.github.io/posts/001-smell/request.md",
    "caption_url": "https://devjwk123.github.io/posts/001-smell/caption.txt",
    "bundle_url": "https://devjwk123.github.io/posts/001-smell/bundle.zip",
-   "caption": "광고 | 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n자취방 환기했는데도 꿉꿉한 냄새 계속 날 때 있죠? ㅠㅠ\n방향제부터 사지 말고 어디서 나는지부터 찾아보세요.\n배수구, 수건, 음식물, 신발장, 이불 순서로 맡아 보면 돼요.\n\n다 살 필요 없고 제일 심한 데 하나만 잡으세요.\n제품 이름은 프로필에 적어 놨어요.\n\n여러분 집은 어디였어요?\n\n#자취 #자취방 #원룸 #자취생",
+   "caption": "자취방 환기했는데도 꿉꿉한 냄새 계속 날 때 있죠? ㅠㅠ\n방향제부터 사지 말고 어디서 나는지부터 찾아보세요.\n배수구, 수건, 음식물, 신발장, 이불 순서로 맡아 보면 돼요.\n\n다 살 필요 없고 제일 심한 데 하나만 잡으세요.\n\n여러분 집은 어디였어요?\n\n#자취 #자취방 #원룸 #자취생",
    "media": [
     {
      "order": 1,
      "url": "https://devjwk123.github.io/posts/001-smell/01.png",
      "alt": "창문을 활짝 열어 놨는데도 방에 냄새가 남아 있어 시무룩한 사람",
-     "bytes": 140960,
-     "sha256": "8c8a5bb33941f8cfd8b5e30cab00a6a420fc47d980e4658fbd6c58a65c6d2918"
+     "bytes": 111925,
+     "sha256": "b8a04ab0ae8bdc2feed0907ee00911bceefb70d8336f6b5e547e840062468ab8"
     },
     {
      "order": 2,
@@ -76,8 +76,8 @@
      "order": 8,
      "url": "https://devjwk123.github.io/posts/001-smell/08.png",
      "alt": "장바구니를 가득 채운 사람에게 내려놓으라고 하는 그림",
-     "bytes": 130938,
-     "sha256": "b1988da21be81319326e132c433d774dbd9d6146cea5a6fea76ed202200423c0"
+     "bytes": 101699,
+     "sha256": "a94db3d32361c76e8d17d4cdeed7039ed4fef7b7a2358985f011866bece18755"
     }
    ],
    "extra": []
@@ -86,19 +86,19 @@
    "id": "002-cold-room",
    "title": "추운 자취방",
    "status": "hold",
-   "status_reason": "광고 표시 문구와 상품 링크가 아직 확정되지 않았습니다.",
+   "status_reason": "사용자의 최종 확인을 기다리는 중입니다.",
    "type": "carousel",
    "request_url": "https://devjwk123.github.io/posts/002-cold-room/request.md",
    "caption_url": "https://devjwk123.github.io/posts/002-cold-room/caption.txt",
    "bundle_url": "https://devjwk123.github.io/posts/002-cold-room/bundle.zip",
-   "caption": "광고 | 이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n자취방 보일러 틀어도 코끝은 시릴 때 있죠? ㅠㅠ\n온도부터 올리지 말고 따뜻한 공기가 어디로 새는지 찾아보세요.\n창문 틈, 유리, 현관문 아래 순서로 손을 대 보면 돼요.\n\n다 살 필요 없고 제일 찬 데 하나만 먼저 막으세요.\n틈을 막았으면 환기는 짧게라도 자주 해 주세요.\n보일러실 환기구는 절대 막으면 안 돼요!\n\n제품 이름은 프로필에 적어 놨어요.\n\n여러분 방은 어디가 제일 추워요?\n\n#자취 #자취방 #원룸 #난방비",
+   "caption": "자취방 보일러 틀어도 코끝은 시릴 때 있죠? ㅠㅠ\n온도부터 올리지 말고 따뜻한 공기가 어디로 새는지 찾아보세요.\n창문 틈, 유리, 현관문 아래 순서로 손을 대 보면 돼요.\n\n다 살 필요 없고 제일 찬 데 하나만 먼저 막으세요.\n틈을 막았으면 환기는 짧게라도 자주 해 주세요.\n보일러실 환기구는 절대 막으면 안 돼요!\n\n여러분 방은 어디가 제일 추워요?\n\n#자취 #자취방 #원룸 #난방비",
    "media": [
     {
      "order": 1,
      "url": "https://devjwk123.github.io/posts/002-cold-room/01.png",
      "alt": "보일러를 27도로 틀어 놓고도 방에서 패딩을 입고 떠는 사람",
-     "bytes": 125283,
-     "sha256": "e55f9e05667d49c09e8096374da50acccb52f8ad203bbdce9724f905a9aa5352"
+     "bytes": 96263,
+     "sha256": "842e8f5f4b7f07b4341db55f604f556c018c37f839a3e1f65c6ce47801d249bd"
     },
     {
      "order": 2,
@@ -146,8 +146,8 @@
      "order": 8,
      "url": "https://devjwk123.github.io/posts/002-cold-room/08.png",
      "alt": "이불을 뒤집어쓰고 귤을 쌓아 둔 사람",
-     "bytes": 136301,
-     "sha256": "cf345c890c6bc9bbade34f7fcc6466a4ca4ae43c3701f63b9a3ad5792cc8ca7c"
+     "bytes": 107078,
+     "sha256": "cd05684d53bdff0be86d4ae50d5467c30813b6df79d19e46c7f31dad0f6b6a9d"
     }
    ],
    "extra": []
