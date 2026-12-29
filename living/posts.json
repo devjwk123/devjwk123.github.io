@@ -44,49 +44,42 @@
    "request_url": "https://devjwk123.github.io/living/posts/003-intro/request.md",
    "caption_url": "https://devjwk123.github.io/living/posts/003-intro/caption.txt",
    "bundle_url": "https://devjwk123.github.io/living/posts/003-intro/bundle.zip",
-   "caption": "자취하다가 이걸 누구한테 묻지 싶을 때 있죠? ㅠㅠ\n그럴 때 두드리라고 옆방에 왔어요. 옆방 선배예요.\n\n냄새, 추위, 빨래, 생활비처럼\n혼자 살면 한 번쯤 막히는 것들, 대신 찾아보고 쉽게 알려 드릴게요.\n안 사도 되는 건 안 사도 된다고 말할게요.\n\n요즘 자취방에서 제일 귀찮은 거 뭐예요?\n댓글로 알려 주시면 많이 나온 것부터 찾아올게요.\n\n#자취 #자취방 #원룸 #자취생",
+   "caption": "자취하다가 이걸 누구한테 묻지 싶을 때 있죠? ㅠㅠ\n그럴 때 두드리라고 옆방에 왔어요. 옆방 선배예요.\n\n냄새, 추위, 빨래, 생활비처럼\n혼자 살면 한 번쯤 막히는 것들, 대신 찾아보고 쉽게 알려 드릴게요.\n꿀팁이랑 꿀템 생기면 여기로 들고 올 테니까 팔로우해 두세요.\n\n요즘 자취방에서 제일 귀찮은 거 뭐예요?\n댓글로 알려 주시면 많이 나온 것부터 찾아올게요.\n\n#자취 #자취방 #원룸 #자취생",
    "media": [
     {
      "order": 1,
      "url": "https://devjwk123.github.io/living/posts/003-intro/01.png",
      "alt": "자취방에서 이거 빨아도 되는지, 버려도 되는지, 먹어도 되는지 몰라 멍하니 서 있는 사람",
-     "bytes": 109268,
-     "sha256": "38e7e649e5736f2a27fcd82970c5e61d7ea0c199e1b3aaea16fec1b21205c059"
+     "bytes": 67366,
+     "sha256": "0bedcb851175c55493728f40a2373c7326fb785c12a1c72940738aa1711137aa"
     },
     {
      "order": 2,
      "url": "https://devjwk123.github.io/living/posts/003-intro/02.png",
      "alt": "빨간 양말과 같이 빨아서 분홍색이 된 흰 티셔츠",
-     "bytes": 158870,
-     "sha256": "e6a0bf0271278f3a6f43c3a0c4a5a3466bff5b3b11df3674fb31a4ab68d20025"
+     "bytes": 95903,
+     "sha256": "a74efda5012b9af45b2414ac2a4e35c590bb0321c6c4901117bf97f8bbe42216"
     },
     {
      "order": 3,
      "url": "https://devjwk123.github.io/living/posts/003-intro/03.png",
      "alt": "옆방 문을 열고 어 왔어 하며 반겨 주는 선배",
-     "bytes": 121943,
-     "sha256": "64a704ea5210d665360c841f3f7fdfdcfd7510ef21fdb6e2b101d039e29ccb78"
+     "bytes": 74374,
+     "sha256": "1b73175b401dcb07d69952ebc9b74aa57603ae22827ad45d4824a38b0095d44b"
     },
     {
      "order": 4,
      "url": "https://devjwk123.github.io/living/posts/003-intro/04.png",
      "alt": "냄새나는 양말, 눈 오는 창문, 세탁기, 돈이 날아가는 지갑",
-     "bytes": 135554,
-     "sha256": "859a04db0b96c19d05801186faa08a24b82c13a80bb392540a624f92df5e32ab"
+     "bytes": 73141,
+     "sha256": "a391f4a99fe63be173140178d4c27cff2e50aec5fd396c1342c8f2904cf90333"
     },
     {
      "order": 5,
      "url": "https://devjwk123.github.io/living/posts/003-intro/05.png",
-     "alt": "손을 들고 진지하게 선서하는 선배",
-     "bytes": 122376,
-     "sha256": "0530523e3773768bf984693c0edd45b6cb95e7fdf77de928cdde143efd535892"
-    },
-    {
-     "order": 6,
-     "url": "https://devjwk123.github.io/living/posts/003-intro/06.png",
-     "alt": "또 오라고 손 흔드는 선배와 인사하고 가는 후배",
-     "bytes": 130056,
-     "sha256": "1d53fcf0c58f2c53260eeed7d44d70719b5fec3f4dc64326a74c33eece9135c3"
+     "alt": "꿀단지를 들고 와서 보여 주는 선배와 반가워하는 후배",
+     "bytes": 77321,
+     "sha256": "caf8b9a7fea26b8e71c4e8d34681807a71897e5862025b77d9e30ab6fc7f2d5b"
     }
    ],
    "extra": []
@@ -107,57 +100,57 @@
      "order": 1,
      "url": "https://devjwk123.github.io/living/posts/004-deposit/01.png",
      "alt": "날개를 달고 날아가는 보증금과 손을 뻗는 사람",
-     "bytes": 101299,
-     "sha256": "17f0ac83fe320f19a686c7de081c5c12c68dfbbbd4b1683bd6f4dc606dcb84cb"
+     "bytes": 63129,
+     "sha256": "401488a0d247b3d6171035638b41bed985c9085277bdf1d77544466e433b89b0"
     },
     {
      "order": 2,
      "url": "https://devjwk123.github.io/living/posts/004-deposit/02.png",
      "alt": "전화로 도배비를 빼겠다는 말을 듣고 아 네 하고 대답하는 사람",
-     "bytes": 133110,
-     "sha256": "6c1142921a82a0ebc1adfbebf472e33540fb3591dd16913d1553df9bec0850da"
+     "bytes": 79493,
+     "sha256": "e090c25fde5e4164b6a0a7cd25c47b7891697afafb9fb868dcfa1cb7aabfa209"
     },
     {
      "order": 3,
      "url": "https://devjwk123.github.io/living/posts/004-deposit/03.png",
      "alt": "오래돼서 낡은 벽지 사진과 저도 좀 거들었어요 하는 해",
-     "bytes": 454168,
-     "sha256": "39288684364a025ea6a38a700ba9e88fef67c871e9841151e66dbeeda6a68d22"
+     "bytes": 409816,
+     "sha256": "7efcf972766a9c375247ea595a5b5ff38d75dbb109b9a969abfa4dab229376e6"
     },
     {
      "order": 4,
      "url": "https://devjwk123.github.io/living/posts/004-deposit/04.png",
      "alt": "벽 모서리에 핀 곰팡이 사진과 이건 저 아니에요 하는 고양이",
-     "bytes": 459663,
-     "sha256": "71e3bdbb13017ee1597797af6c13227469aae905abb5228be095bc7ace227cc6"
+     "bytes": 404726,
+     "sha256": "43efc903e2007e5ab8740d7cd8d31a92724f7f94f101027358bff5a26712024e"
     },
     {
      "order": 5,
      "url": "https://devjwk123.github.io/living/posts/004-deposit/05.png",
      "alt": "계약서의 작은 특약 글씨를 돋보기로 보는 그림",
-     "bytes": 127446,
-     "sha256": "85729e9de3eadbc631400ad2d7002e149ad767c67a838eb10e3b7b830eb32338"
+     "bytes": 81865,
+     "sha256": "b8f59c9724459fee421efe90d6594b1de5fdb5d42b42cff2d87ab869b45a09d5"
     },
     {
      "order": 6,
      "url": "https://devjwk123.github.io/living/posts/004-deposit/06.png",
      "alt": "보증금에서 돈을 빼겠다는 문자에 내역과 영수증을 달라고 답하는 화면",
-     "bytes": 148597,
-     "sha256": "f7dd938ee4fa36552c6e514ea15efd9e549eb1c87b28d4ea2b347d5d0743bfdd"
+     "bytes": 87738,
+     "sha256": "9403ba40a680e4d785dbc68bf654febb8a0d53d0ff0370d531f8b833fb034e38"
     },
     {
      "order": 7,
      "url": "https://devjwk123.github.io/living/posts/004-deposit/07.png",
      "alt": "이삿날 방 사진을 찍는 선배",
-     "bytes": 398933,
-     "sha256": "1245e7e5adc4ad17bea93c2dbb92abd2c0be1cc04bfbeb3be848e1267c5671d2"
+     "bytes": 342644,
+     "sha256": "34f5a47275a869568a02e33aa0b93ca6491a6a687706c29d41dffd45d56fe609"
     },
     {
      "order": 8,
      "url": "https://devjwk123.github.io/living/posts/004-deposit/08.png",
      "alt": "보증금을 지키고 껴안은 사람",
-     "bytes": 111407,
-     "sha256": "60544a34abe825da2882657947f9801e433b2d593c42dcd3870995fa6babeb64"
+     "bytes": 68711,
+     "sha256": "3a935eef132f94006a86e62b3d68dac70bc55996f920c9dfef9b7e8d369383e1"
     }
    ],
    "extra": [
@@ -187,50 +180,50 @@
      "order": 1,
      "url": "https://devjwk123.github.io/living/posts/005-safety-insurance/01.png",
      "alt": "모르는 사이에 옆에 서 있던 보험증과 어리둥절한 사람",
-     "bytes": 92875,
-     "sha256": "9896d42ff837124fe2a3208f066f67bc3217a8357aefee90d9f86f19b1b6f421"
+     "bytes": 60439,
+     "sha256": "a0b3028445a23eec87c0ae0a341cac59c67627def29e10de31f7b97463748084"
     },
     {
      "order": 2,
      "url": "https://devjwk123.github.io/living/posts/005-safety-insurance/02.png",
      "alt": "반창고를 붙이고 괜찮다고 하지만 안 괜찮은 사람",
-     "bytes": 133860,
-     "sha256": "eae299e07426f3e9ca885d92f49792ac83b997ce3eff73a365615b4f1906dcc4"
+     "bytes": 86810,
+     "sha256": "3bbcf8a138512e0f73a26a04025f73a7ee5b4cc3429ce098ccd7671f61755bbe"
     },
     {
      "order": 3,
      "url": "https://devjwk123.github.io/living/posts/005-safety-insurance/03.png",
      "alt": "보험료를 대신 내고 뿌듯해하는 시청 건물",
-     "bytes": 139119,
-     "sha256": "6eaa6430ba84acec724d3acec484c557d3c86d3c6c9890b9af7fd3bd6a8f362f"
+     "bytes": 84556,
+     "sha256": "283ba8ad7deb255e8950024a506d7b2da357f95ee48325885f59a3eea2b607fb"
     },
     {
      "order": 4,
      "url": "https://devjwk123.github.io/living/posts/005-safety-insurance/04.png",
      "alt": "불을 끄는 소방관, 지하철, 산책하는 개 사진",
-     "bytes": 508239,
-     "sha256": "d57a273e16793eafe3d25bf2bb4f6ed9c01b42024ae0a3b4e48c284a1a971f67"
+     "bytes": 460798,
+     "sha256": "dca89aa4fe0c3471adbc4a043ce14236fd92ed4b92b1e92c867cfd1fe10c4df4"
     },
     {
      "order": 5,
      "url": "https://devjwk123.github.io/living/posts/005-safety-insurance/05.png",
      "alt": "자고 있는 보험금을 깨우는 선배",
-     "bytes": 137816,
-     "sha256": "5f540c9da9cfba64e9824600a55026a24648169fe19fb909830b4c81a64e9793"
+     "bytes": 89692,
+     "sha256": "0fa1d5e5dfe09794ea8c7198066d123bf51474e21b9e45cc89a353451435c934"
     },
     {
      "order": 6,
      "url": "https://devjwk123.github.io/living/posts/005-safety-insurance/06.png",
      "alt": "휴대폰으로 재난보험24에서 지역을 골라 검색하는 화면",
-     "bytes": 136876,
-     "sha256": "cd5164eee926ec4770dcf3488ccb00e6bbd149234c24079dbb4eeb910a1f677b"
+     "bytes": 80403,
+     "sha256": "f02fcce5ea67226158d9945cafc062f32d2ba0b5d8d1affb4c3990979d723bf8"
     },
     {
      "order": 7,
      "url": "https://devjwk123.github.io/living/posts/005-safety-insurance/07.png",
      "alt": "너도 보험이 있다고 알려 주는 선배와 놀라는 후배",
-     "bytes": 108636,
-     "sha256": "60667e64d7e27fc821dc0f92734fa254cdf4ff4f72e93849d0d111c3c5560449"
+     "bytes": 62589,
+     "sha256": "9cb70175522941ad8830f27055b347f12f8c339f781af90c904e1c71671cf83e"
     }
    ],
    "extra": [
@@ -260,57 +253,57 @@
      "order": 1,
      "url": "https://devjwk123.github.io/living/posts/001-smell/01.png",
      "alt": "창문을 활짝 열어 놨는데도 방에 냄새가 남아 있어 시무룩한 사람",
-     "bytes": 111925,
-     "sha256": "b8a04ab0ae8bdc2feed0907ee00911bceefb70d8336f6b5e547e840062468ab8"
+     "bytes": 72516,
+     "sha256": "24503fd0b8c73426215d16ddea85a07ad349e2191338660cb63e7d848f1203d4"
     },
     {
      "order": 2,
      "url": "https://devjwk123.github.io/living/posts/001-smell/02.png",
      "alt": "식은땀 흘리며 방향제를 뿌리는데 꽃향기와 냄새가 같이 떠다니는 그림",
-     "bytes": 180565,
-     "sha256": "3ed8b1ff36bfebe688cbcf49b9236d55d92bdd335e71f3e7a9af0ab62a0c6f1c"
+     "bytes": 105850,
+     "sha256": "15ff59097547c56cc2c94d1ef5ba28cc6c60a29ce3291147b998fa7729d9995a"
     },
     {
      "order": 3,
      "url": "https://devjwk123.github.io/living/posts/001-smell/03.png",
      "alt": "배수구에서 나 왔어 하며 올라오는 냄새",
-     "bytes": 153349,
-     "sha256": "afbe02c808b5d796dec88ea0609b90528d749ab77a60d7b071737ada742947aa"
+     "bytes": 91286,
+     "sha256": "7c71144e7de776769de5c6e30bee5a09885ff80b66f88320922ed36e1ef4dbe0"
     },
     {
      "order": 4,
      "url": "https://devjwk123.github.io/living/posts/001-smell/04.png",
      "alt": "방금 빨았는데 냄새나서 억울한 표정의 수건",
-     "bytes": 146869,
-     "sha256": "3c20de043fa1aaad85a0972438a2e5da87bbaa6abfa3a74a5a8f47a11667fc83"
+     "bytes": 85700,
+     "sha256": "44a1e50dcbaae2c0767c06e84cb9780e79fac30632095055f537c94ac78a46fa"
     },
     {
      "order": 5,
      "url": "https://devjwk123.github.io/living/posts/001-smell/05.png",
      "alt": "나흘째 못 나가고 있는 음식물 쓰레기 봉투",
-     "bytes": 135591,
-     "sha256": "5a9e09f500a3ac55d43518f27c19ee00326c1d90c391ac9778ff4a54d800f747"
+     "bytes": 81624,
+     "sha256": "a162572f036080c2a732fa56f4de7f555ae7436235c23ac39b60e9e06827b643"
     },
     {
      "order": 6,
      "url": "https://devjwk123.github.io/living/posts/001-smell/06.png",
      "alt": "신발 냄새를 맡고 쓰러진 사람",
-     "bytes": 152316,
-     "sha256": "70b51d2a49f43c99b3dc41bbac3df64e068874db1901091454a8e6bf1c019b71"
+     "bytes": 91101,
+     "sha256": "a14c7de89c477b3deb620d5fd57ef738eea95f71a26dfb122d31c5c65dce48da"
     },
     {
      "order": 7,
      "url": "https://devjwk123.github.io/living/posts/001-smell/07.png",
      "alt": "냄새나는 이불을 덮고 나 아니라고 하는 사람",
-     "bytes": 147115,
-     "sha256": "34dd99dad0a33a10e9ac1d00c480df2e61472a5054a433cf3bc25263363c7665"
+     "bytes": 86187,
+     "sha256": "a42bcbfebf00082264e887b4d6ad0ab0e647b2f2b1c40a88a7331782a94045e7"
     },
     {
      "order": 8,
      "url": "https://devjwk123.github.io/living/posts/001-smell/08.png",
      "alt": "장바구니를 가득 채운 사람에게 내려놓으라고 하는 그림",
-     "bytes": 101699,
-     "sha256": "a94db3d32361c76e8d17d4cdeed7039ed4fef7b7a2358985f011866bece18755"
+     "bytes": 67572,
+     "sha256": "30648083ee92c4265bfccc599913c8fdd645ba1e0011b9f397764ebbe1a3adcd"
     }
    ],
    "extra": []
@@ -331,57 +324,57 @@
      "order": 1,
      "url": "https://devjwk123.github.io/living/posts/002-cold-room/01.png",
      "alt": "보일러를 27도로 틀어 놓고도 방에서 패딩을 입고 떠는 사람",
-     "bytes": 96263,
-     "sha256": "842e8f5f4b7f07b4341db55f604f556c018c37f839a3e1f65c6ce47801d249bd"
+     "bytes": 63169,
+     "sha256": "368f7e674a13b9ed7e82695fd062b829f7196c2f164f0279213b920d8bc296ad"
     },
     {
      "order": 2,
      "url": "https://devjwk123.github.io/living/posts/002-cold-room/02.png",
      "alt": "난방비 고지서를 보고 놀란 사람과 옆에 걸린 패딩",
-     "bytes": 153127,
-     "sha256": "09c05b4ba538d1cec77dc2b4b890e4c133c64de90dad379b6c64c5f5c84f0a9a"
+     "bytes": 90687,
+     "sha256": "d47b62672ad6a639d939558fd084c79612269fc06d898f8d626075bcb133c941"
     },
     {
      "order": 3,
      "url": "https://devjwk123.github.io/living/posts/002-cold-room/03.png",
      "alt": "창문 틈으로 웃으며 들어오는 찬 바람",
-     "bytes": 148246,
-     "sha256": "d354fb529379a33ef65ea21cb0f0d19bffde3a986b77bdcd0520b41d38f0399a"
+     "bytes": 83462,
+     "sha256": "3ef06270d90d5e22717ad8072bad5d2f042ec0edcf2b333483685411257b4ef7"
     },
     {
      "order": 4,
      "url": "https://devjwk123.github.io/living/posts/002-cold-room/04.png",
      "alt": "뽁뽁이를 두르고 따뜻해진 창문",
-     "bytes": 184794,
-     "sha256": "60ba5b6608d668a26a92c826d77d70feda7216e774b3a901b4ebbb2655b34c78"
+     "bytes": 112198,
+     "sha256": "1db7fe413ea24f5c96a1c408922db932b2ca6a7e291524e20254fd9683b526de"
     },
     {
      "order": 5,
      "url": "https://devjwk123.github.io/living/posts/002-cold-room/05.png",
      "alt": "길이가 짧아서 발이 시린 커튼",
-     "bytes": 124558,
-     "sha256": "51ffd6f8b7e39c927d5fae2cb650a02fbe2b8f4054502c27234fe79490832bb5"
+     "bytes": 68568,
+     "sha256": "d3d5cc564920cc07af169d48baa4cfedae56b2a6002bedc89bd03c45f2a16cf3"
     },
     {
      "order": 6,
      "url": "https://devjwk123.github.io/living/posts/002-cold-room/06.png",
      "alt": "현관문 아래 틈으로 실례합니다 하며 들어오는 찬 바람",
-     "bytes": 147776,
-     "sha256": "3749888e21260f35cda5e67c5c7bc57342029e2c9c0c3513b788314c86f63f7b"
+     "bytes": 82816,
+     "sha256": "5cf1ecb8bd6e7a2d561218f19f444298edd82a9cf232e9c7c5d5a25e1ae3e64d"
     },
     {
      "order": 7,
      "url": "https://devjwk123.github.io/living/posts/002-cold-room/07.png",
      "alt": "나가려는 사람을 붙잡고 우는 보일러",
-     "bytes": 144205,
-     "sha256": "d607dcc52d9eb0e31201f3bd8923e83d50372430150768dcca8a118e4a1e4ab1"
+     "bytes": 88757,
+     "sha256": "be3ba98554ea72d6cda9ec3a8e280fdea5464ff05ea165bdfe2ad37d0751f786"
     },
     {
      "order": 8,
      "url": "https://devjwk123.github.io/living/posts/002-cold-room/08.png",
      "alt": "이불을 뒤집어쓰고 귤을 쌓아 둔 사람",
-     "bytes": 107078,
-     "sha256": "cd05684d53bdff0be86d4ae50d5467c30813b6df79d19e46c7f31dad0f6b6a9d"
+     "bytes": 76191,
+     "sha256": "62c9387388679fff91a88b17d8311dc95e40361738a2ffcd35febf7ce3a2db22"
     }
    ],
    "extra": []

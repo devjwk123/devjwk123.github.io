@@ -5,7 +5,7 @@
 - 상태: hold (아직 올리지 말 것)
 - 이유: 사용자의 최종 확인을 기다리는 중입니다.
 - 종류: 여러 장 게시물(캐러셀)
-- 파일 수: 6
+- 파일 수: 5
 - 한 번에 받기: https://devjwk123.github.io/living/posts/003-intro/bundle.zip
 
 **지금은 올리지 마세요. 상태가 ready로 바뀐 뒤에 진행하세요.**
@@ -28,9 +28,7 @@
 4. https://devjwk123.github.io/living/posts/003-intro/04.png
    - 대체 텍스트: 냄새나는 양말, 눈 오는 창문, 세탁기, 돈이 날아가는 지갑
 5. https://devjwk123.github.io/living/posts/003-intro/05.png
-   - 대체 텍스트: 손을 들고 진지하게 선서하는 선배
-6. https://devjwk123.github.io/living/posts/003-intro/06.png
-   - 대체 텍스트: 또 오라고 손 흔드는 선배와 인사하고 가는 후배
+   - 대체 텍스트: 꿀단지를 들고 와서 보여 주는 선배와 반가워하는 후배
 
 ## 캡션
 원본 파일: https://devjwk123.github.io/living/posts/003-intro/caption.txt
@@ -41,7 +39,7 @@
 
 냄새, 추위, 빨래, 생활비처럼
 혼자 살면 한 번쯤 막히는 것들, 대신 찾아보고 쉽게 알려 드릴게요.
-안 사도 되는 건 안 사도 된다고 말할게요.
+꿀팁이랑 꿀템 생기면 여기로 들고 올 테니까 팔로우해 두세요.
 
 요즘 자취방에서 제일 귀찮은 거 뭐예요?
 댓글로 알려 주시면 많이 나온 것부터 찾아올게요.

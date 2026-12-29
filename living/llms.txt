@@ -24,7 +24,7 @@
   - 요청: https://devjwk123.github.io/living/tasks/002-profile-photo/request.md
 
 ## 게시물
-- [hold] 계정 소개 (여러 장 게시물(캐러셀), 파일 6개)
+- [hold] 계정 소개 (여러 장 게시물(캐러셀), 파일 5개)
   - 요청: https://devjwk123.github.io/living/posts/003-intro/request.md
   - 묶음: https://devjwk123.github.io/living/posts/003-intro/bundle.zip
 - [hold] 보증금 (여러 장 게시물(캐러셀), 파일 8개)
