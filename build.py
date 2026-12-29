@@ -7,8 +7,7 @@ BASE='https://devjwk123.github.io/'
 ST={'ready':'올려도 됨','hold':'아직 올리지 말 것','done':'이미 올림 (다시 올리지 말 것)'}
 KIND={'carousel':'여러 장 게시물(캐러셀)','reel':'릴스','image':'사진 1장 게시물'}
 posts=[]
-for d in sorted((R/'posts').iterdir()):
-    if not (d/'meta.json').exists(): continue
+for d in sorted((p for p in (R/'posts').iterdir() if (p/'meta.json').exists()),key=lambda p:json.loads((p/'meta.json').read_text())['order']):
     m=json.loads((d/'meta.json').read_text()); i=d.name; u=f'{BASE}posts/{i}/'
     assert m['status'] in ST and m['type'] in KIND
     cap=(d/'caption.txt').read_text().strip()
@@ -34,7 +33,7 @@ for d in sorted((R/'posts').iterdir()):
         for n in names:
             zi=zipfile.ZipInfo(f'{i}/{n}',(2026,1,1,0,0,0)); zi.external_attr=0o644<<16
             z.writestr(zi,(d/n).read_bytes())
-    posts.append(dict(id=i,title=m['title'],status=m['status'],status_reason=m.get('status_reason',''),type=m['type'],
+    posts.append(dict(id=i,upload_order=m['order'],title=m['title'],status=m['status'],status_reason=m.get('status_reason',''),type=m['type'],
         request_url=u+'request.md',caption_url=u+'caption.txt',bundle_url=u+'bundle.zip',caption=cap,
         media=[dict(order=n,url=u+x['file'],alt=x['alt'],bytes=(d/x['file']).stat().st_size,sha256=hashlib.sha256((d/x['file']).read_bytes()).hexdigest()) for n,x in enumerate(m['media'],1)],
         extra=[dict(url=u+x['file'],about=x['about']) for x in m.get('extra',[])]))
@@ -51,6 +50,7 @@ RULES=['작업 요청과 게시물 두 가지가 있습니다. 작업 요청을 
  '작업 요청은 상태가 ready인 것만, 그 요청의 request.md에 적힌 범위 안에서만 합니다.',
  '로그인, 비밀번호, 인증번호가 필요하면 멈추고 사용자가 직접 하게 합니다.',
  '게시물은 상태가 ready인 것만 올립니다. hold와 done은 올리지 않습니다.',
+ 'ready인 게시물이 여러 개면 목록에 나온 순서대로 하나씩 올립니다.',
  '게시물 하나가 폴더 하나입니다. 먼저 그 게시물의 request.md를 읽습니다.',
  '이미지, 영상, 캡션은 고치지 않고 그대로 옮깁니다.',
  '계정 이름은 이 사이트에 적혀 있지 않습니다. 사용자가 알려 준 계정만 씁니다.',
